@@ -1,0 +1,81 @@
+.container {
+	max-width: 800px;
+	margin: 24px auto;
+	padding: 12px;
+	font-family: sans-serif, "Times New Roman", Times, serif;
+}
+
+.controls {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+.search {
+	flex: 1 1 auto;
+	padding: 8px;
+	font-size: 15px;
+}
+.smallButton,
+.primary {
+	padding: 8px 12px;
+	cursor: pointer;
+}
+.primary {
+	background: #1976d2;
+	color: white;
+	border: none;
+}
+.smallButton {
+	background: #eee;
+	border: 1px solid #ccc;
+}
+
+.list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.taskCard {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border: 1px solid #ddd;
+	padding: 10px;
+	border-radius: 6px;
+	background: #fff;
+}
+.taskTitle {
+	flex: 1;
+	margin-right: 12px;
+	color: black;
+	text-decoration: none;
+	display: block;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.smallMeta {
+	min-width: 24px;
+	text-align: center;
+}
+
+.backBtn {
+	margin-bottom: 12px;
+}
+.taskFullTitle {
+	margin: 8px 0;
+}
+.taskActions {
+	display: flex;
+	gap: 8px;
+	margin-top: 12px;
+}
+.danger {
+	background: rgb(190, 54, 54);
+	color: white;
+	border: none;
+	padding: 8px 12px;
+	cursor: pointer;
+}
